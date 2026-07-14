@@ -1,0 +1,710 @@
+{
+    "MTS_Train_1004_0": [
+        "The patient's past medical history includes back closure for spina bifida, hysterectomy, breast reduction, and a shunt.",
+        [
+            "She had surgery for spina bifida when she was a baby and they had to put a shunt."
+        ]
+    ],
+    "MTS_Train_1013_0": [
+        "The patient's current medications include ibuprofen prn.",
+        [
+            "Doctor: You can take Ibuprofen as needed for pain."
+        ]
+    ],
+    "MTS_Train_1040_0": [
+        "The patient's past surgical history includes cabg, appendectomy, tonsillectomy.",
+        [
+            "And I have had my tonsils and appendix taken out."
+        ]
+    ],
+    "MTS_Train_105_0": [
+        "The clinical assessment is exposure to ant bait.",
+        [
+            "Doctor: Your daughter had an exposure to the ant bait but we are not sure if she actually ingested any of it."
+        ]
+    ],
+    "MTS_Train_1060_0": [
+        "The patient's chief complaint is swelling of lips causing difficulty swallowing.",
+        [
+            "Patient: I think I got some allergy, my lips are swollen and its causing me difficulty in swallowing."
+        ]
+    ],
+    "MTS_Train_1084_0": [
+        "The patient's current medications include accutane and ovcon.",
+        [
+            "Doctor: Do you take Accutane and Ovcon?"
+        ]
+    ],
+    "MTS_Train_1085_0": [
+        "The patient's current medications include tylenol.",
+        [
+            "Patient: I take Tylenol."
+        ]
+    ],
+    "MTS_Train_1094_0": [
+        "The patient's past medical history includes significant for hypertension, type 2 diabetes mellitus, asthma, and high cholesterol.",
+        [
+            "Patient: Sure, I have had hypertension, diabetes, asthma and cholesterol problem."
+        ]
+    ],
+    "MTS_Train_1099_0": [
+        "The patient's past medical history includes he has had some wheezing in the past but nothing recently.",
+        [
+            "I had some wheezing when I first started the antibiotics, but it's improved a ton."
+        ]
+    ],
+    "MTS_Train_1121_0": [
+        "The patient's chief complaint is \"i took ecstasy.\".",
+        [
+            "Patient: I took Ecstasy over the weekend and I feel weird still."
+        ]
+    ],
+    "MTS_Train_113_0": [
+        "The patient's past medical history includes hypertension.",
+        [
+            "Yes, I have hypertension but no diabetes."
+        ]
+    ],
+    "MTS_Train_1140_0": [
+        "The treatment plan is as tolerated.  continue water exercise five days a week.",
+        [
+            "Yeah, I've been hitting the pool five days outta the week."
+        ]
+    ],
+    "MTS_Train_1141_0": [
+        "The history of present illness is back and neck pain.",
+        [
+            "Patient: I got into a car accident a long time ago and I have always had neck pain."
+        ]
+    ],
+    "MTS_Train_1145_0": [
+        "The patient's past medical history includes the patient has a history of multiple medical problems including hypothyroidism, hypertension, and gallbladder difficulties.",
+        [
+            "I have hyperthyroidism, and I've had gallbladder issues for some time now."
+        ]
+    ],
+    "MTS_Train_1160_0": [
+        "Laboratory results indicate the only significant finding in the ultrasound of the area is that it shows this to be related to bone.",
+        [
+            "Well, I am looking at your ultrasound report and honestly the only significant finding of this area is that it shows to be related to bone."
+        ]
+    ],
+    "MTS_Train_1174_0": [
+        "The patient's current medications include tylenol for pain.",
+        [
+            "Just Tylenol for my pain."
+        ]
+    ],
+    "MTS_Train_118_0": [
+        "The patient's past surgical history includes the patient has a past surgical history of appendectomy and hysterectomy.",
+        [
+            "Yeah, I've had an appendectomy and hysterectomy, actually."
+        ]
+    ],
+    "MTS_Train_1186_0": [
+        "The review of systems indicates constitutional:  no fever. ent:  not remarkable. respiratory:  no cough or shortness of breath. cardiovascular:  the patient denies chest pain. gastrointestinal:  no nausea.  no vomiting.  no history of gi bleed. genitourinary:  no dysuria.  no hematuria. endocrine:  negative for diabetes or thyroid problems. neurologic:  no history of cva or tia. rest of review of systems is not remarkable.",
+        [
+            "Patient: Nope, nothing like that."
+        ]
+    ],
+    "MTS_Train_1190_0": [
+        "The patient's chief complaint is left leg pain.",
+        [
+            "Patient: I have this leg pain on my left side."
+        ]
+    ],
+    "MTS_Train_1196_0": [
+        "The patient's past surgical history includes vasectomy.",
+        [
+            "Yes, I had a vasectomy some time ago."
+        ]
+    ],
+    "MTS_Train_13_0": [
+        "The patient's past medical history includes pud, ?stroke and memory difficulty in the past 1-2 years.",
+        [
+            "Guest_family: She has a history of peptic ulcer disease and we think she may have had a possible stroke three or four years ago."
+        ]
+    ],
+    "MTS_Train_143_0": [
+        "The patient's family and social history includes noncontributory.",
+        [
+            "Both my parents died of old age."
+        ]
+    ],
+    "MTS_Train_151_0": [
+        "The patient's disposition is stable.",
+        [
+            "Patient: It feels good."
+        ]
+    ],
+    "MTS_Train_155_0": [
+        "The patient's current medications include synthroid and lipitor.",
+        [
+            "Yes I am taking thyroid meds and Lipitor."
+        ]
+    ],
+    "MTS_Train_166_0": [
+        "The patient's past surgical history includes lower extremity vein stripping, tonsillectomy and adenoidectomy.",
+        [
+            "It says here you've had some stripping of veins in your legs, a tonsillectomy, and a adenoidectomy."
+        ]
+    ],
+    "MTS_Train_17_0": [
+        "The patient's chief complaint is intractable nausea and vomiting.",
+        [
+            "Patient: Just nausea and vomiting."
+        ]
+    ],
+    "MTS_Train_175_0": [
+        "The clinical assessment is clinical sinusitis and secondary cough.",
+        [
+            "Yes, it is probably sinus infection and then cough secondary to that infection."
+        ]
+    ],
+    "MTS_Train_201_0": [
+        "The patient's current medications include abilify.",
+        [
+            "I take Abilify to help with my mood."
+        ]
+    ],
+    "MTS_Train_206_0": [
+        "The patient has an allergy to eggs and peanuts.",
+        [
+            "Yes, I am allergic to eggs and peanuts."
+        ]
+    ],
+    "MTS_Train_215_0": [
+        "The diagnosis is hypothermia.",
+        [
+            "Well, this is a case of hypothermia."
+        ]
+    ],
+    "MTS_Train_219_0": [
+        "Imaging results show x-rays shows no open fracture or bony abnormality.",
+        [
+            "So, I am looking at his x ray and it does not show any open fracture or any kind of bone abnormality."
+        ]
+    ],
+    "MTS_Train_222_0": [
+        "The patient's chief complaint is possible exposure to ant bait.",
+        [
+            "Guest_family: I think my baby got into the ant bait."
+        ]
+    ],
+    "MTS_Train_23_0": [
+        "The patient has an allergy to penicillin.",
+        [
+            "Yes, I am allergic to Penicillin."
+        ]
+    ],
+    "MTS_Train_236_0": [
+        "The patient's family and social history includes mother, father and siblings were alive and well.",
+        [
+            "My mom, dad and siblings are good."
+        ]
+    ],
+    "MTS_Train_241_0": [
+        "The history of present illness is the patient is in with several medical problems.  he complains his mouth being sore since last week and also some \"trouble with my eyes.\"  he states that they feel \"funny\" but he is seeing okay.  he denies any more diarrhea or abdominal pain.  bowels are working okay.  he denies nausea or diarrhea.  eating is okay.  he is emptying his bladder okay.  he denies dysuria.  his back is hurting worse.  he complains of right shoulder pain and neck pain over the last week but denies any injury.  he reports that his cough is about the same.",
+        [
+            "Yeah, I am also having some trouble with my eyes, I am able see fine, but it feels kind of funny."
+        ]
+    ],
+    "MTS_Train_245_0": [
+        "The patient's current medications include nexium.",
+        [
+            "Patient: I took Nexium."
+        ]
+    ],
+    "MTS_Train_25_0": [
+        "The clinical assessment is blood-borne pathogen exposure secondary to contaminated needlestick.",
+        [
+            "Doctor: We are looking at blood born pathogen exposure secondary to needlestick."
+        ]
+    ],
+    "MTS_Train_251_0": [
+        "The physical examination reveals msk: no crepitation, defect, tenderness, masses or swellings.  no loss of muscle tone or strength.",
+        [
+            "Doctor: Good, so your muscle strength is good, no loss of muscle tone there."
+        ]
+    ],
+    "MTS_Train_252_0": [
+        "The patient's chief complaint is nausea.",
+        [
+            "Well, I am having nausea"
+        ]
+    ],
+    "MTS_Train_260_0": [
+        "The patient's disposition is improved and stable.",
+        [
+            "Doctor: Your condition is improved, and you look pretty stable."
+        ]
+    ],
+    "MTS_Train_264_0": [
+        "The patient's chief complaint is jaw pain this morning.",
+        [
+            "Patient: I have pain in my jaw since the morning."
+        ]
+    ],
+    "MTS_Train_266_0": [
+        "The treatment plan is ada 1800-calorie diet.",
+        [
+            "Patient: I've been following the A D A diet online and maxing out at around eighteen hundred calories per day."
+        ]
+    ],
+    "MTS_Train_272_0": [
+        "The patient's past surgical history includes permcath insertion times 3 and peritoneal dialysis.",
+        [
+            "Looks like you had a PermCath inserted three times and received peritoneal dialysis"
+        ]
+    ],
+    "MTS_Train_273_0": [
+        "The patient's past medical history includes he has had bilateral knee replacement three years ago and experiences some pain in his knees with this.",
+        [
+            "Patient: I had knee replacement for both my knees three years ago and now I am having some pain."
+        ]
+    ],
+    "MTS_Train_277_0": [
+        "The patient's current medications include albuterol.",
+        [
+            "Patient: I use my Albuterol inhaler."
+        ]
+    ],
+    "MTS_Train_283_0": [
+        "The patient's chief complaint is abdominal pain, nausea and vomiting.",
+        [
+            "Patient: I am having stomach pain."
+        ]
+    ],
+    "MTS_Train_288_0": [
+        "The patient's disposition is stable.",
+        [
+            "Doctor: He's stable."
+        ]
+    ],
+    "MTS_Train_295_0": [
+        "The diagnosis is migraine headache.",
+        [
+            "This sounds like it is a migraine headache."
+        ]
+    ],
+    "MTS_Train_30_0": [
+        "The patient's chief complaint is suspicious calcifications upper outer quadrant, left breast.",
+        [
+            "Patient: I feel this lump on the upper side of my breast."
+        ]
+    ],
+    "MTS_Train_304_0": [
+        "The patient's disposition is stable.",
+        [
+            "You are stable."
+        ]
+    ],
+    "MTS_Train_308_0": [
+        "The patient's chief complaint is abdominal pain.",
+        [
+            "Patient: I have pain in my tummy."
+        ]
+    ],
+    "MTS_Train_32_0": [
+        "The patient's chief complaint is lump in the chest wall.",
+        [
+            "Patient: Fine, but I have this weird lump in my chest."
+        ]
+    ],
+    "MTS_Train_321_0": [
+        "The patient's past medical history includes anemia, high cholesterol, and hypothyroidism. past.",
+        [
+            "I have anemia, high cholesterol, and, um, hypothyroidism."
+        ]
+    ],
+    "MTS_Train_323_0": [
+        "The patient's chief complaint is \"trouble breathing.\".",
+        [
+            "Patient: I have been having some trouble breathing."
+        ]
+    ],
+    "MTS_Train_325_0": [
+        "The patient's current medications include she is on two different medications, neither of which she can remember the name and why she is taking it.",
+        [
+            "Patient: I have two, but I do not remember their name or why I am taking it."
+        ]
+    ],
+    "MTS_Train_326_0": [
+        "The patient's family and social history includes patient admits a family history of anxiety, stress disorder associated with mother.",
+        [
+            "My mom dealt a long time with anxiety and stress disorder."
+        ]
+    ],
+    "MTS_Train_329_0": [
+        "The history of present illness is this is a return visit to the endocrine clinic for the patient with history as noted above.  she is 45 years old.  her last visit was about 6 months ago.  since that time, the patient states her health has remained unchanged.  currently, primary complaint is one of fatigue that she feels throughout the day.  she states, however, she is doing well with cpap and wakes up feeling refreshed but tends to tire out later in the day.  in terms of her thyroid issues, the patient states that she is not having signs or symptoms of thyroid excess or hypothyroidism.  she is not reporting temperature intolerance, palpitations, muscle weakness, tremors, nausea, vomiting, constipation, hyperdefecation or diarrhea.  her weight has been stable.  she is not reporting proximal muscle weakness.",
+        [
+            "The C P A P is doing fine"
+        ]
+    ],
+    "MTS_Train_333_0": [
+        "The physical examination reveals general: the patient is awake and alert, in no apparent distress, appropriate, pleasant and cooperative.  no dysarthria is noted.  no discomfort on presentation is noted.",
+        [
+            "I feel fine."
+        ]
+    ],
+    "MTS_Train_342_0": [
+        "The patient's past medical history includes includes chronic diarrhea as i mentioned before and chronic obstructive pulmonary disease secondary to heavy smoking.",
+        [
+            "Yeah, I have chronic diarrhea, and C O P D."
+        ]
+    ],
+    "MTS_Train_356_0": [
+        "The patient's current medications include benicar 20 mg daily; multivitamin; glucosamine; vitamin b complex; vitamin e and a low-dose aspirin.",
+        [
+            "Patient:  I take some multivitamin, glucosamine, Vitamin B complex, Vitamin E and a low dose Aspirin."
+        ]
+    ],
+    "MTS_Train_360_0": [
+        "The patient's past medical history includes diabetes, hypertension, elevated lipids, status post cva, and diabetic retinopathy.",
+        [
+            "Doctor: I have here hypertension, diabetes, diabetic retinopathy, and elevated lipids."
+        ]
+    ],
+    "MTS_Train_373_0": [
+        "The patient's past surgical history includes bilateral pinning of her ears.",
+        [
+            "I had pinning surgery done on both of my ears."
+        ]
+    ],
+    "MTS_Train_388_0": [
+        "The treatment plan is as tolerated.",
+        [
+            "Doctor: As long as you are doing fine, having no pain, I think we are okay."
+        ]
+    ],
+    "MTS_Train_415_0": [
+        "The patient's past surgical history includes none.",
+        [
+            "Doctor: I see here that you have no surgical history."
+        ]
+    ],
+    "MTS_Train_423_0": [
+        "The history of present illness is followup evaluation and management of chronic medical conditions.",
+        [
+            "Okay, so you're in for a follow up for your neck and back pain."
+        ]
+    ],
+    "MTS_Train_440_0": [
+        "The clinical assessment is 1.  postsurgical menopause. 2.  mood swings.",
+        [
+            "Doctor: Based on all the symptoms my assessment would be mood swings along with postsurgical menopause."
+        ]
+    ],
+    "MTS_Train_445_0": [
+        "The patient's past surgical history includes eye surgery, cataract surgery and lumbar decompression.",
+        [
+            "Doctor: Looks like you had eye surgery, cataract surgery, and lumbar decompression, correct?"
+        ]
+    ],
+    "MTS_Train_452_0": [
+        "The patient's current medications include insulin (unknown dosage).",
+        [
+            "Doctor: How much Insulin do you take?"
+        ]
+    ],
+    "MTS_Train_459_0": [
+        "The patient's current medications include 1. prilosec. 2. tramadol p.r.n.",
+        [
+            "Patient: I take Prilosec and Tramadol when I have back pain."
+        ]
+    ],
+    "MTS_Train_46_0": [
+        "The patient's past surgical history includes right knee surgery, cosmetic surgery, and carotid sinus surgery.",
+        [
+            "Yeah, actually I've had it on my knee, a nose job, and, um, carotid sinus surgery."
+        ]
+    ],
+    "MTS_Train_467_0": [
+        "The patient's current medications include proventil and allegra.",
+        [
+            "I take Allegra for seasonal allergies."
+        ]
+    ],
+    "MTS_Train_493_0": [
+        "The patient's chief complaint is fever of unknown origin.",
+        [
+            "I've had a fever on and off for the past few days."
+        ]
+    ],
+    "MTS_Train_5_0": [
+        "The patient's past medical history includes asthma.",
+        [
+            "Doctor: How's your asthma since you started using your inhaler again?"
+        ]
+    ],
+    "MTS_Train_51_0": [
+        "The patient's disposition is fair, but improved.",
+        [
+            "Patient: I am feeling pretty fair, improving slowly."
+        ]
+    ],
+    "MTS_Train_557_0": [
+        "The patient has an allergy to iv contrast.",
+        [
+            "Patient: I am allergic to IV contrast."
+        ]
+    ],
+    "MTS_Train_576_0": [
+        "Imaging results show chest x-ray revealed a diffuse pulmonary edema.",
+        [
+            "Doctor: Your chest x ray showed diffuse pulmonary edema."
+        ]
+    ],
+    "MTS_Train_582_0": [
+        "The patient's chief complaint is chest pain.",
+        [
+            "Guest_family: He is complaining of chest pain."
+        ]
+    ],
+    "MTS_Train_598_0": [
+        "The patient's past surgical history includes circumcision.",
+        [
+            "Doctor: He had circumcision?"
+        ]
+    ],
+    "MTS_Train_618_0": [
+        "The patient's past surgical history includes cesarean section x 2.",
+        [
+            "Actually, I had two c sections for both of my sons."
+        ]
+    ],
+    "MTS_Train_622_0": [
+        "The patient's past surgical history includes he had a history of surgery for an undescended testicle.",
+        [
+            "Yeah, I have, I actually had it to repair an undescended testicle."
+        ]
+    ],
+    "MTS_Train_626_0": [
+        "The patient's past medical history includes he also has anxiety and depression.",
+        [
+            "Guest_family: My father has a history of depression and anxiety."
+        ]
+    ],
+    "MTS_Train_648_0": [
+        "The patient's chief complaint is itchy rash.",
+        [
+            "Patient: No, it's just really itchy."
+        ]
+    ],
+    "MTS_Train_66_0": [
+        "The patient's family and social history includes htn, father with sle, uncle with addison's disease.",
+        [
+            "My dad has lupus and his brother has Addison's disease."
+        ]
+    ],
+    "MTS_Train_660_0": [
+        "The patient's chief complaint is headache.",
+        [
+            "I have a bad headache"
+        ]
+    ],
+    "MTS_Train_671_0": [
+        "The patient's chief complaint is headache and pain in the neck and lower back.",
+        [
+            "Patient: I've had a headache all week along with neck and lower back pain."
+        ]
+    ],
+    "MTS_Train_677_0": [
+        "The patient's chief complaint is headache.",
+        [
+            "Patient: I am having a headache."
+        ]
+    ],
+    "MTS_Train_68_0": [
+        "The patient's current medications include oxycontin and vicodin.",
+        [
+            "Oxycontin and Vicodin."
+        ]
+    ],
+    "MTS_Train_686_0": [
+        "The patient's past medical history includes copd and hypertension.",
+        [
+            "Doctor: As per your chart, I see you have C O P D and hypertension."
+        ]
+    ],
+    "MTS_Train_69_0": [
+        "The patient's current medications include listed as invega and risperdal.",
+        [
+            "Doctor: All I can see is Risperdal and Invega."
+        ]
+    ],
+    "MTS_Train_712_0": [
+        "The review of systems indicates hematologic/lymphatic:: normal; negative for anemia, swollen glands, or blood disorders.",
+        [
+            "So, I am looking at your reports, you don't have anemia or any other blood disorders."
+        ]
+    ],
+    "MTS_Train_717_0": [
+        "The patient's family and social history includes lives with parents and sisters.",
+        [
+            "Mainly my parents and my sisters."
+        ]
+    ],
+    "MTS_Train_731_0": [
+        "The patient's chief complaint is nausea and feeling faint.",
+        [
+            "And I feel very dizzy like I am going to faint."
+        ]
+    ],
+    "MTS_Train_743_0": [
+        "The patient's chief complaint is left flank pain and unable to urinate.",
+        [
+            "I have not been able to go pee, and I have had this sharp pain in my left side."
+        ]
+    ],
+    "MTS_Train_75_0": [
+        "The patient's past medical history includes asthma and allergies.",
+        [
+            "Oh, I have allergies and asthma."
+        ]
+    ],
+    "MTS_Train_752_0": [
+        "The patient's immunization history shows up-to-date.",
+        [
+            "Doctor: Our records show that he is up to date with his vaccinations."
+        ]
+    ],
+    "MTS_Train_756_0": [
+        "The patient's chief complaint is fever.",
+        [
+            "Guest_family: He has a fever."
+        ]
+    ],
+    "MTS_Train_758_0": [
+        "The patient has an allergy to sulfa.",
+        [
+            "I'm allergic to Sulfa drugs."
+        ]
+    ],
+    "MTS_Train_762_0": [
+        "The patient's past medical history includes depression.",
+        [
+            "Well, I've had depression for a while now."
+        ]
+    ],
+    "MTS_Train_768_0": [
+        "The patient's past medical history includes childhood illnesses: (+) strep throat (+) mumps (+) chickenpox.",
+        [
+            "I had strep throat, mumps, and, um, chickenpox growing up."
+        ]
+    ],
+    "MTS_Train_773_0": [
+        "The history of present illness is the patient states that he feels sick and weak.",
+        [
+            "and I can barely move."
+        ]
+    ],
+    "MTS_Train_78_0": [
+        "The patient's chief complaint is right-sided facial droop and right-sided weakness.",
+        [
+            "Guest_family: She is complaining of weakness on the right side of her face."
+        ]
+    ],
+    "MTS_Train_791_0": [
+        "The patient's disposition is stable.",
+        [
+            "Yes I am fine."
+        ]
+    ],
+    "MTS_Train_83_0": [
+        "The patient's past medical history includes significant for asthma, allergic rhinitis and cervical dysplasia.",
+        [
+            "You had asthma, nasal inflammation, and some abnormal growth on you neck, correct?"
+        ]
+    ],
+    "MTS_Train_833_0": [
+        "The patient's immunization history shows none.",
+        [
+            "Patient: I've actually never been vaccinated before."
+        ]
+    ],
+    "MTS_Train_837_0": [
+        "The history of present illness is as per dr. x without any changes or corrections.",
+        [
+            "Doctor: According to him, I see no changes or correction to your present illness, right?"
+        ]
+    ],
+    "MTS_Train_849_0": [
+        "The patient's past surgical history includes significant for history of lumpectomy on the left breast, breast augmentation surgery, cholecystectomy, cardiac ablation x3, left knee surgery as well as removal of half the pancreas.",
+        [
+            "Patient: I do not have a gall bladder, then I had a breast augmentation, I have had heart surgeries three times and they have removed half of my pancreas."
+        ]
+    ],
+    "MTS_Train_850_0": [
+        "The physical examination reveals general: alert and in no apparent distress, calm, cooperative, and communicative.",
+        [
+            "She is alert, and I was able to communicate with her and take her history, she was cooperative and calmy responded to all my questions."
+        ]
+    ],
+    "MTS_Train_860_0": [
+        "The patient's past surgical history includes hernia repair.",
+        [
+            "I had a hernia repair back in O ten."
+        ]
+    ],
+    "MTS_Train_880_0": [
+        "The patient's past medical history includes otherwise, reviewed.  fairly healthy.",
+        [
+            "I have always been healthy my whole life."
+        ]
+    ],
+    "MTS_Train_886_0": [
+        "The clinical assessment is upper respiratory infection.",
+        [
+            "Hm it appears that you have a U R I."
+        ]
+    ],
+    "MTS_Train_890_0": [
+        "The patient's chief complaint is abdominal pain.",
+        [
+            "Patient: My stomach!"
+        ]
+    ],
+    "MTS_Train_903_0": [
+        "The patient's current medications include augmentin; detrol la; lisinopril.",
+        [
+            "Patient: Augmentin, Detroal LA and lisinopril."
+        ]
+    ],
+    "MTS_Train_938_0": [
+        "The patient's chief complaint is chronic abdominal pain.",
+        [
+            "Patient: I am having a bellyache."
+        ]
+    ],
+    "MTS_Train_956_0": [
+        "The patient's chief complaint is vomiting and nausea.",
+        [
+            "Patient: I have a queasy tummy and the feeling that I am about to throw up all the time."
+        ]
+    ],
+    "MTS_Train_97_0": [
+        "The patient's chief complaint is toothache.",
+        [
+            "Have pain in my tooth."
+        ]
+    ],
+    "MTS_Train_984_0": [
+        "The patient's chief complaint is abdominal pain.",
+        [
+            "Patient: All over my belly."
+        ]
+    ],
+    "MTS_Train_994_0": [
+        "The patient's chief complaint is arm and leg jerking.",
+        [
+            "Well, I am having this weird jerky movement in my arm and leg."
+        ]
+    ],
+    "MTS_Train_999_0": [
+        "The patient's past medical history includes unremarkable.",
+        [
+            "I've never had any problems."
+        ]
+    ]
+}
